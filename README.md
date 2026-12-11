@@ -13,4 +13,4 @@
 ### 📂 Тестовая документация:
 * 👉 **[Google Таблица с чек-листами и баг-репортами](https://docs.google.com/spreadsheets/d/1rDJoW9AI26kOtisStbqRUaDDZ704ngEAQMTavQzPAP8/edit)** — открывается в браузере.
   Вкладки: Чек-лист «Статус заказа», Данные валидации полей, Баг-репорты, Тест-кейсы для мобильного приложения.
-* 📦 **[Архив с приложениями к баг-репортам: скриншоты и скринкасты](https://drive.google.com/file/d/1j5ekWe6faLms8WCdTD30e49j1DJOBfVH/view)** (`.rar`)
+* 📦 **[Архив с приложениями к баг-репортам: скриншоты и скринкасты](https://drive.google.com/file/d/12jGjJXqUKh5WntCtg4yB6krbb1h2xatP/view?usp=sharing)** (`.zip`)
